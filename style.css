@@ -55,7 +55,7 @@ body{
 #imgBox img{
     width: 200px;
     padding: 10px;
-    display: block;      /* makes it a block element */
+    display: block;      
     margin: 0 auto; 
 
 }
